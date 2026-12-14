@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix MB Dental Clinic PWA",
+  "description": "Modern Arabic RTL dental clinic management app featuring patient tracking, FDI dental charts, appointments, and billing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
